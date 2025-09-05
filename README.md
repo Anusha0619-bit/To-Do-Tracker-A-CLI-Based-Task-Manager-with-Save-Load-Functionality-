@@ -25,7 +25,7 @@ This project allows users to manage their daily tasks directly from the command 
 
 1. **Clone this repository:**
      bash
-   git clone https://github.com/YourUsername/To-Do-Tracker.git
+   git clone https://github.com/Anusha0619-bit/To-Do-Tracker.git
 2.**Navigate into the project folder:**   
      cd To-Do-Tracker
 3.**Run the program:**
